@@ -1,0 +1,34 @@
+= Task Zero
+
+:page-readme:
+:page-repo: https://github.com/devtools-course/task-zero
+
+image::img.png[width=75%]
+
+What does Homer say in this picture?
+
+== Solution submission
+
+. Create a branch `task0`
+. Create a directory `task0`
+. Create a file `run.sh` inside the directory
+. Make `run.sh` executable
+. Add code to `run.sh` so that it prints the correct answer when executed
+
+== Questions
+
+> This section contains questions to help you solve the task and better understand the topic
+
+* What does the phrase mean?
+
+== Copyright
+
+pass:[<i class="fab fa-creative-commons"></i>]
+pass:[<i class="fab fa-creative-commons-by"></i>]
+pass:[<i class="fab fa-creative-commons-nc"></i>]
+pass:[<i class="fab fa-creative-commons-sa"></i>]
+
+The project is licensed under the terms of the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
+
+(C) 2026-present *Iwan Kalinin* <mailto:koefic.cien@gmail.com[koefic.cien@gmail.com]>
+
