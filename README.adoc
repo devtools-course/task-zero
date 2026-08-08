@@ -3,7 +3,7 @@
 :page-readme:
 :page-repo: https://github.com/devtools-course/task-zero
 
-image::img.png[width=75%]
+image::https://raw.githubusercontent.com/devtools-course/task-zero/refs/heads/main/img.png[width=75%]
 
 What does Homer say in this picture?
 
